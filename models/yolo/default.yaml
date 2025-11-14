@@ -1,0 +1,10 @@
+# Default YOLO training configuration placeholder.
+# Update the paths and hyperparameters to match your dataset.
+model: yolov8n.pt
+data: data/processed/dataset.yaml
+epochs: 100
+batch: 16
+imgsz: 640
+project: runs/train
+name: exp
+

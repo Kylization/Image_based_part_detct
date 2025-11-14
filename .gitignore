@@ -1,0 +1,24 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+.env/
+
+# IDE / editor files
+.vscode/
+.idea/
+.DS_Store
+
+# Ultralytics outputs
+runs/
+
+# Local data & weights (adjust if you intend to version control them)
+data/raw/
+data/processed/
+models/checkpoints/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
